@@ -94,3 +94,11 @@ Source: Product owner's answer 7.
 - **GIVEN** a vision rider starts mid-year
 - **WHEN** the rider becomes effective
 - **THEN** allowances SHALL start fresh and frequency limits SHALL start fresh
+
+### Requirement: Partner file layout
+Fabrikam can accept a standard file layout.
+
+#### Scenario: Short-notice start needs approval
+- **GIVEN** an eligibility file is sent
+- **WHEN** Fabrikam receives the eligibility file
+- **THEN** the eligibility at Fabrikam is updated
