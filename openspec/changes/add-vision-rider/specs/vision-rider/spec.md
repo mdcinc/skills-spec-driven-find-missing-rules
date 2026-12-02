@@ -96,9 +96,9 @@ Source: Product owner's answer 7.
 - **THEN** allowances SHALL start fresh and frequency limits SHALL start fresh
 
 ### Requirement: Partner file layout
-Fabrikam can accept a standard file layout.
+Fabrikam MUST accept a standard file layout.
 
 #### Scenario: Short-notice start needs approval
 - **GIVEN** an eligibility file is sent
 - **WHEN** Fabrikam receives the eligibility file
-- **THEN** the eligibility at Fabrikam is updated
+- **THEN** the eligibility at Fabrikam MUST be updated
